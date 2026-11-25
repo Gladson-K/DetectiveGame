@@ -1,5 +1,9 @@
 # MARKED - Tales of the Marked  (Detective Game, Version 2)
 
+## Description
+
+Hidden-object detective game where every player gets a randomized set of cases across multiple storylines.
+
 A hidden-object detective game where **every player gets a different set of cases**.
 
 You are a detective tracing serial menaces across India. Each *Tale* is a storyline:

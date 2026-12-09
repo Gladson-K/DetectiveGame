@@ -1,0 +1,23 @@
+{
+  "name": "DetectiveGame",
+  "slug": "DetectiveGame",
+  "repo": "https://github.com/Gladson-K/DetectiveGame",
+  "tagline": "Narrative detective game",
+  "description": "Unity detective game with launcher, assets and Docker packaging.",
+  "version": "1.0.0",
+  "stack": [
+    "Unity",
+    "C#",
+    "Docker"
+  ],
+  "safety": null,
+  "checks": [
+    "docker compose config",
+    "dotnet --info"
+  ],
+  "links": {
+    "Repository": "https://github.com/Gladson-K/DetectiveGame",
+    "README": "https://github.com/Gladson-K/DetectiveGame#readme"
+  },
+  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+}

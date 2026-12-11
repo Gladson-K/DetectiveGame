@@ -19,5 +19,14 @@
     "Repository": "https://github.com/Gladson-K/DetectiveGame",
     "README": "https://github.com/Gladson-K/DetectiveGame#readme"
   },
-  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+  "footer": "Read-only local console · synthetic/demo data only",
+  "domain": "Products & Interaction",
+  "accent": "#f0b46c",
+  "use_cases": [
+    "Play or extend a narrative detective game.",
+    "Create new case storylines and hidden-object scenes.",
+    "Learn Unity project structure for a content-driven game."
+  ],
+  "quick_start": "docker build -t detective-game-dev .",
+  "models": []
 }
